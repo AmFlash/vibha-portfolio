@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1769ff"/>
+      <stop offset="1" stop-color="#7b2ff7"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="#141414"/>
+  <circle cx="200" cy="200" r="200" fill="url(#g)"/>
+  <circle cx="200" cy="155" r="62" fill="#ffffff" opacity="0.92"/>
+  <path d="M200 220 c-64 0 -112 42 -112 96 l0 84 c68 40 156 40 224 0 l0 -84 c0 -54 -48 -96 -112 -96z" fill="#ffffff" opacity="0.92"/>
+  <text x="200" y="385" font-family="-apple-system, Segoe UI, sans-serif" font-size="20" fill="#ffffff" text-anchor="middle" opacity="0.55">YOUR PHOTO</text>
+</svg>
